@@ -1,0 +1,8 @@
+pandas
+openpyxl
+requests
+pywin32
+psutil
+selenium
+undetected-chromedriver
+websocket-client
